@@ -32,7 +32,7 @@ main() {
         fail "manifest contract failed" || return 1
 
     # Build inputs are pinned: base image digest and checksum-verified upstream binary.
-    contains Dockerfile 'FROM cloudron/base:6.0.1@sha256:7b1e729960c3ca312d26e886917ba89483241bba0219ff292858e10d9d5768ee' || return 1
+    contains Dockerfile 'FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c1850b0c27f00d5bc7b' || return 1
     grep -Eq '^ARG HEADSCALE_SHA256=[0-9a-f]{64}$' Dockerfile || fail "Headscale binary checksum not pinned" || return 1
     version="$(sed -n 's/^ARG HEADSCALE_VERSION=//p' Dockerfile)"
     [[ "$(jq -r .upstreamVersion CloudronManifest.json)" == "${version}" ]] ||
