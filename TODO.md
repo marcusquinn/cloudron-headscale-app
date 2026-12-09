@@ -68,15 +68,11 @@ Format: `- [ ] tNNN Description @owner #tag ~estimate risk:level logged:date`
 
 ## Backlog
 
-- [x] t4 Package Headscale as a Cloudron app through Community Apps submission #feature #cloudron #interactive #auto-dispatch ~6h tier:standard ref:GH#1 pr:#3 logged:2026-09-27 -> [todo/tasks/t4-brief.md] completed:2026-09-28
-- [x] t5 Qualify Headscale package on Cloudron and submit to Community Apps #ops #cloudron #interactive ~1h blocked-by:t4 ref:GH#2 pr:#21 logged:2026-09-27 -> [todo/tasks/t5-brief.md] completed:2026-10-27
 
 <!--TOON:backlog[0]{id,desc,owner,tags,est,risk,logged,status}:
 -->
 
-- [x] t6 docs: link the Cloudron forum announcement #documentation ref:GH#23 pr:#24 completed:2026-10-27
 
-- [x] t7 chore: release 0.1.1 with the forum link #documentation ref:GH#26 pr:#27 completed:2026-10-27
 
 - [x] t8 docs: make SECURITY.md supported versions release-independent #documentation ref:GH#40 -> [todo/tasks/t8-brief.md] pr:#41 completed:2026-12-03
 
@@ -93,6 +89,7 @@ Format: `- [ ] tNNN Description @owner #tag ~estimate risk:level logged:date`
 -->
 
 ## Done
+<!-- todo-archive: high-water=t7; older done/declined entries are in todo/done/YYYY-MM.md (GH#41532) -->
 
 <!--TOON:done[0]{id,desc,owner,tags,est,actual,logged,started,completed,status}:
 -->
