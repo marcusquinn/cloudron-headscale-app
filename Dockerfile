@@ -2,8 +2,8 @@ FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c18
 
 LABEL org.opencontainers.image.source="https://github.com/marcusquinn/cloudron-headscale-app"
 
-ARG HEADSCALE_VERSION=0.29.8
-ARG HEADSCALE_SHA256=4f55dc066924bdc234a4b300c7330df4fbd89d42ba180176b6335d4a3c19759b
+ARG HEADSCALE_VERSION=0.29.9
+ARG HEADSCALE_SHA256=b40becb5d94675a05fa7ec11a5ccd0c5c92ecaf03aee80afd3b0c05ef1cfe746
 
 ENV PATH="/app/code/bin:${PATH}" \
     HEADSCALE_CONFIG=/app/data/config.yaml \

@@ -13,6 +13,15 @@ changelog is `CHANGELOG`.
   profile until the listing reads `packageUrl`. `packageUrl` stays set to this
   repository.
 
+## [0.1.7] - 2026-12-23
+
+### Changed
+
+- Update Headscale to 0.29.9, built with Go 1.27.5 and updated dependencies
+  fixing vulnerabilities in `net/http`, `encoding/json` and `mime`, and adding
+  support for ML-DSA-44, ML-DSA-65 and ML-DSA-87 OIDC ID tokens.
+- Minimum supported Tailscale client remains 1.80.0.
+
 ## [0.1.6] - 2026-11-27
 
 ### Changed
