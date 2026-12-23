@@ -1,3 +1,7 @@
+[0.1.7]
+* Update Headscale to 0.29.9, built with Go 1.27.5 and updated dependencies fixing net/http, encoding/json and mime vulnerabilities, plus ML-DSA OIDC ID token support.
+* Minimum supported Tailscale client remains 1.80.0.
+
 [0.1.6]
 * Update Headscale to 0.29.8, which sends each peer its own capability version so newer Tailscale clients can connect to older ones.
 * Minimum supported Tailscale client remains 1.80.0.
