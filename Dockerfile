@@ -9,7 +9,7 @@ ENV PATH="/app/code/bin:${PATH}" \
     HEADSCALE_CONFIG=/app/data/config.yaml \
     HEADSCALE_VERSION=${HEADSCALE_VERSION}
 
-RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl gosu && rm -rf /var/lib/apt/lists/* \
+RUN test -s /etc/ssl/certs/ca-certificates.crt && command -v curl && command -v gosu \
     && mkdir -p /app/code/bin \
     && curl --fail --location --retry 3 --output /app/code/bin/headscale "https://github.com/juanfont/headscale/releases/download/v${HEADSCALE_VERSION}/headscale_${HEADSCALE_VERSION}_linux_amd64" \
     && printf '%s  %s\n' "${HEADSCALE_SHA256}" /app/code/bin/headscale | sha256sum --check --strict \
